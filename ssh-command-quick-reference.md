@@ -1,0 +1,1 @@
+ssh -L 1525:gwynne.cs.ualberta.ca:1251 <yourccid>@ohaton.cs.ualberta.ca
