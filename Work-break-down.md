@@ -6,7 +6,7 @@ Uploading module--Michael X
 
 Display module--Vinson & Michael X
 
-Search module
+Search module--Michael R
 
 Data analysis module--Michael X
 
